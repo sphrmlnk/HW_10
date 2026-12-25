@@ -1,0 +1,20 @@
+# Compiled app file
+*.app
+
+# Symbol packages folder
+.alpackages/
+
+# Launch configuration folder
+.vscode/
+
+# AL cache folder
+.alcache/
+
+# AL snapshots
+.snapshots/
+
+# Test results
+TestResults.xml
+
+# Compiled translation files
+Translations/
